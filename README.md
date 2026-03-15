@@ -2,30 +2,15 @@
 
 Dự án phân tích cảm xúc người dùng trên nền tảng Twitter sử dụng các kỹ thuật Khai phá dữ liệu và Học máy. Đây là Bài tập lớn môn **Khai phá dữ liệu (CO3069)** - Học kỳ 251 - Đại học Bách Khoa TP.HCM.
 
-## 👥 Thành viên thực hiện
-
-| Họ và tên | MSSV | Nhiệm vụ chính |
-| --- | --- | --- |
-| **Nguyễn Huy Hoàng** | 2211091 | Tiền xử lý và phân tích dữ liệu 
-
- |
-| **Trần Quốc Khánh** | 2211536 | Hiện thực các thuật toán Machine Learning 
-
- |
-| **Dinh Nguyễn Việt Khiêm** | 2211565 | Đánh giá mô hình và báo cáo 
-
- |
 
 ## 📖 Giới thiệu đề tài
 
 Đề tài tập trung xây dựng hệ thống tự động phân loại cảm xúc (Tích cực/Tiêu cực) của các tweet nhằm hỗ trợ doanh nghiệp thấu hiểu khách hàng và giám sát dư luận xã hội.
 
-* 
-**Tập dữ liệu:** Sentiment140 gồm 1.600.000 tweet đã gán nhãn.
+* **Tập dữ liệu:** Sentiment140 gồm 1.600.000 tweet đã gán nhãn.
 
 
-* 
-**Công cụ:** Python (NLTK, Scikit-learn, Pandas, Matplotlib, Seaborn).
+* **Công cụ:** Python (NLTK, Scikit-learn, Pandas, Matplotlib, Seaborn).
 
 
 
@@ -35,20 +20,16 @@ Dự án phân tích cảm xúc người dùng trên nền tảng Twitter sử d
 
 Do đặc thù tweet chứa nhiều nhiễu, nhóm đã thực hiện chuỗi các bước:
 
-* 
-**Làm sạch văn bản:** Loại bỏ URL, mentions (@user), hashtag (#), số và ký tự đặc biệt.
+* **Làm sạch văn bản:** Loại bỏ URL, mentions (@user), hashtag (#), số và ký tự đặc biệt.
 
 
-* 
-**Chuẩn hóa:** Chuyển về chữ thường, xử lý khoảng trắng thừa.
+* **Chuẩn hóa:** Chuyển về chữ thường, xử lý khoảng trắng thừa.
 
 
-* 
-**Loại bỏ từ dừng (Stopwords Removal):** Loại bỏ các từ phổ biến không mang giá trị cảm xúc (the, is, at...).
+* **Loại bỏ từ dừng (Stopwords Removal):** Loại bỏ các từ phổ biến không mang giá trị cảm xúc (the, is, at...).
 
 
-* 
-**Đưa từ về gốc (Stemming):** Sử dụng thuật toán PorterStemmer.
+* **Đưa từ về gốc (Stemming):** Sử dụng thuật toán PorterStemmer.
 
 
 
@@ -60,16 +41,13 @@ Sử dụng phương pháp **TF-IDF (Term Frequency-Inverse Document Frequency)*
 
 Nhóm đã hiện thực và thử nghiệm 3 thuật toán:
 
-1. 
-**K-Nearest Neighbors (KNN):** Dựa trên khoảng cách giữa các điểm dữ liệu.
+1. **K-Nearest Neighbors (KNN):** Dựa trên khoảng cách giữa các điểm dữ liệu.
 
 
-2. 
-**Multinomial Naive Bayes (MNB):** Dựa trên xác suất có điều kiện, phù hợp với dữ liệu văn bản rời rạc.
+2. **Multinomial Naive Bayes (MNB):** Dựa trên xác suất có điều kiện, phù hợp với dữ liệu văn bản rời rạc.
 
 
-3. 
-**Logistic Regression (LR):** Mô hình phân loại tuyến tính dự đoán xác suất qua hàm Sigmoid.
+3. **Logistic Regression (LR):** Mô hình phân loại tuyến tính dự đoán xác suất qua hàm Sigmoid.
 
 
 
